@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Schweizer Ortsnamen-Quiz</title>
+   <link rel="stylesheet" href="style.css">
+   <script type="module" src="quiz.js"></script>
+</head>
+<body>
+   <main class="quiz">
+      <header>
+         <!-- Use one title for both the page and the quiz. -->
+         <h1>Schweizer Ortsnamen-Quiz</h1>
+         <!-- Define the reference used to judge every answer. -->
+         <p class="intro">Kennst du die Schweizer Ortschaften?
+            Bei Fragen nach existierenden Ortschaften ist die
+            <a href='https://de.wikipedia.org/wiki/Liste_der_Ortschaften_der_Schweiz'>Wikipedia-Liste der Ortschaften der Schweiz</a> massgebend
+            (Stand: 1. Juli 2022).</p>
+      </header>
+
+      <section class="card" aria-live="polite">
+         <div id="welcome">
+            <p>Bei jeder Frage ist genau eine Antwort richtig.</p>
+            <!-- Enable the quiz after its questions have loaded. -->
+            <button id="start" class="primary" disabled>Fragen werden geladen …</button>
+            <p id="load-error" role="alert" hidden></p>
+         </div>
+         <!-- Keep answered questions in a scrollable history. -->
+         <div id="previous-question" class="previous-question" hidden></div>
+         <div id="question-area" hidden>
+            <p id="progress" class="progress"></p>
+            <!-- Keep question emphasis styled in the history as well. -->
+            <h2 id="question" class="question">Welcher Name existiert wirklich?</h2>
+            <div id="answers" class="answers"></div>
+            <p id="feedback" class="feedback" role="status"></p>
+            <!-- Show an optional explanation after an answer is selected. -->
+            <p id="explanation" class="explanation" hidden></p>
+         </div>
+         <div id="result" hidden>
+            <h2>Gut gespielt!</h2>
+            <p id="score"></p>
+            <button id="restart" class="primary">Noch einmal</button>
+         </div>
+      </section>
+   </main>
+</body>
+</html>

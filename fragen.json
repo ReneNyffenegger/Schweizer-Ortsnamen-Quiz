@@ -1,0 +1,662 @@
+[
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Schelten",
+      "f": [
+         "Schimpfen",
+         "Tadeln"
+      ],
+      "e": "Bis 1914 hiess die Gemeinde offiziell <em>La Scheulte</em>. Sie ist bevölkerungsmässig die drittkleinste Gemeinde der Schweiz"
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Auw",
+      "f": [
+         "Auweija",
+         "Autsch"
+      ],
+      "e": "Der Ortsname stammt vom althochdeutschen <em>ouwa</em> und bedeutet «wassernahes Land»."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Kastanienbaum",
+      "f": [
+         "Apfelbaum",
+         "Lindenbaum"
+      ]
+   },
+   {
+      "q": "Wie heisst Burgdorf auf Französisch",
+      "c": "Berthoud",
+      "f": [
+         "Chateaux-en-Ville",
+         "Baurtleffe"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Alle",
+      "f": [
+         "Keine",
+         "Jede"
+      ],
+      "e": "Alle liegt im Kt. Jura und wurde früher auf Deutsch «Hall» genannt."
+   },
+   {
+      "q": "Wie heisst Davos auf rätoromanisch",
+      "c": "Tavau",
+      "f": [
+         "Tavotg",
+         "Davs"
+      ],
+      "e": "Und auf italienisch heisst Davos <em>Davate</em>."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Kehrsatz",
+      "f": [
+         "Umsatz",
+         "Hauptsatz"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Samstagern",
+      "f": [
+         "Montagern",
+         "Sonntagern"
+      ],
+      "e": "Der Ursprung des Ortsnamens ist nicht belegt. Die populärste Deutung ist die, dass in diesem Gebiet am Samstag das Einsammeln von Eicheln erlaubt war, woraus sich der Begriff <em>samstagern</em> ableitete."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Abländschen",
+      "f": [
+         "Umländschen",
+         "Inländschen"
+      ],
+      "e": "Als Ortsname ist 1681 Anflentschen und 1684 Ablentschen bezeugt. Der Name scheint keltischen Ursprungs zu sein und bedeutet «wasserreiche Gegend»."
+   },
+   {
+      "q": "Wie heisst Einsiedeln auf rätoromanisch?",
+      "c": "Nossadunnaun",
+      "f": [
+         "Enschlarigna",  
+         "Brinsauls"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Bruderholz",
+      "f": [
+         "Schwesterbaum",
+         "Elterntanne"
+      ],
+      "e": "Der Name leitet sich von den Waldbrüdern (Einsiedlern) ab, welche in kleinen Gehölzstreifen an den Steilhängen des Bruderholzes hausten."
+   },
+   {
+      "q": "Was ist der frühere deutsche Name von Yverdon",
+      "c": "Iferten",
+      "f": [
+         "Ifbaden",
+         "Iftigen"
+      ],
+      "e": "Der frühere deutsche Name Iferten oder Ifferten wird heute kaum mehr verwendet."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Einigen",
+      "f": [
+         "Streiten",
+         "Vertragen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Scherz",
+      "f": [
+         "Ulk",
+         "Witz"
+      ],
+      "e": "Der Ortsname ist alteuropäischen Ursprungs; er leitet sich von <em>Skarantia</em> ab, was «Ort mit steinigem Boden» bedeutet. Es gibt auch ein <em>Lüscherz</em>, <em>Scherzingen</em> und <em>Twann-Tüscherz</em>."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Schnaus",
+      "f": [
+         "Saus",
+         "Braus"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Schönenwerd",
+      "f": [
+         "Schönensei",
+         "Schönenbleib"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Stilli",
+      "f": [
+         "Luti",
+         "Ruhigi"
+      ],
+      "e": "Auf Althochdeutsch bezeichnet Stilli eine «ruhig dahinfliessende Wasserstelle»."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Castro",
+      "f": [
+         "Pinochet",
+         "Franco"
+      ]
+   },
+   {
+      "q": "Wie heisst Flüelen auf italienisch",
+      "c": "Fiora",
+      "f": [
+         "Fluala",
+         "Falesia"
+      ]
+   },
+   {
+      "q": "Wie heisst/hiess Bellinzona auf Deutsch?",
+      "c": "Bellenz",
+      "f": [
+         "Velinson",
+         "Schöne Zone"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Rue",
+      "f": [
+         "Luut",
+         "Lislig"
+      ],
+     "e": "Rue ist eine Ortschaft im Kanton Freiburg."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Unterwasser",
+      "f": [
+         "Oberwasser",
+         "Imwasser"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Mund",
+      "f": [
+         "Nase",
+         "Auge"
+      ],
+      "e": "Der Ortsname geht auf frankoprovenzalisch mont, munt zurück, das seinerseits von lateinisch mons, Akkusativ montem «Berg» stammt."
+   },
+   {
+      "q": "Wie heisst Glarus auf Französisch?",
+      "c": "Glaris",
+      "f": [
+         "Glarus",
+         "Gloor"
+      ]
+   },
+   {
+      "q": "Wie heisst Airolo auf romanisch",
+      "c": "Iriel",
+      "f": [
+         "Iroltg",
+         "Airols"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Winkel",
+      "f": [
+         "Zirkel",
+         "Lineal"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Meilen",
+      "f": [
+         "Inchen",
+         "Footen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Arni",
+      "f": [
+         "Lindt",
+         "Frigor"
+      ],
+      "e": "Es gibt ein Arni im Kt. Bern und Kt. Aargau"
+   },
+   {
+      "q": "Welcher Ortschaft steht <em>nicht</em> im Ortschaftenverzeichnis?",
+      "c": "Fuchsen",
+      "f": [
+         "Dachsen",
+         "Bibern"
+      ],
+      "e": "Es gibt ein Bibern in Solothurn und eines in Schaffhausen."
+   },
+   {
+      "q": "Wie heisst Vissoie auf Deutsch?",
+      "c": "Esso",
+      "f": [
+         "Wieso",
+         "Issau"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Bulle",
+      "f": [
+         "Ochse",
+         "Stier"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Signôra",
+      "f": [
+         "Signôre",
+         "Signorina"
+      ]
+   },
+   {
+      "q": "Wie heisst München auf Italienisch",
+      "c": "Monaco di Baviera",
+      "f": [
+         "Minca",
+         "Munico"
+      ]
+   },
+   {
+      "q": "Wie heisst Lugano auf Deutsch",
+      "c": "Lauis",
+      "f": [
+         "Lukanz",
+         "Elligen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Filet",
+      "f": [
+         "Huft",
+         "Stotzen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Hornussen",
+      "f": [
+         "Schwingen",
+         "Jodeln"
+      ],
+      "e": "Der Ortsname stammt vom althochdeutschen Horskwininghofun und bedeutet «bei den Höfen der Sippe des Horskwin»."
+   },
+   {
+      "q": "Wie heisst Andermatt auf romanisch",
+      "c": "Ursera",
+      "f": [
+         "En la prada",
+         "Andèrs"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "La Rippe",
+      "f": [
+         "La Lippe",
+         "L'Hippe"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Winden",
+      "f": [
+         "Drehen",
+         "Biegen"
+      ]
+   },
+   {
+      "q": "Welcher Ortschaft steht <em>nicht</em> im Ortschaftenverzeichnis?",
+      "c": "Roten",
+      "f": [
+         "Grünen",
+         "Blauen"
+      ],
+      "e": "Rodels heisst allerdings auf rumänisch auch Roten."
+   },
+   {
+      "q": "Wie heisst Bulle auf Deutsch",
+      "c": "Boll",
+      "f": [
+         "Bül",
+         "Gebulten"
+      ]
+   },
+   {
+      "q": "Welcher Ortschaft steht <em>nicht</em> im Ortschaftenverzeichnis?",
+      "c": "Jadenn",
+      "f": [
+         "Jakobsbad",
+         "Jaun",
+         "Jaberg"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Kiesen",
+      "f": [
+         "Stauben",
+         "Sanden"
+      ]
+   },
+   {
+      "q": "Wie heisst Visp auf Französisch?",
+      "c": "Viège",
+      "f": [
+         "Vîp",
+         "Fispe"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Rolle",
+      "f": [
+         "Salto",
+         "Rad"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Ursy",
+      "f": [
+         "Heidy",
+         "Vreny"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Matt",
+      "f": [
+         "Hell",
+         "Bunt"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Lachen",
+      "f": [
+         "Kichern",
+         "Weinen"
+      ],
+      "e": "Der Name Lachen stammt von althochdeutsch lahha «Lache, Sumpf» und bezieht sich auf das sumpfige Ufer am Obersee, an dem Lachen liegt."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Perlen",
+      "f": [
+         "Kristall",
+         "Diamant"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Erde",
+      "f": [
+         "Luft",
+         "Wasser"
+      ],
+      "e": "Erde ist eine Ortschaft im französischen Wallis."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Hundwil",
+      "f": [
+         "Katzwil",
+         "Mauswil"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Sulz",
+      "f": [
+         "Bouillon",
+         "Gelatine"
+      ],
+      "e": "Es gibt ein Sulz im Kt. Aargau und im Kt. Luzern."
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Martina",
+      "f": [
+         "Regula",
+         "Sabina"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Laura",
+      "f": [
+         "Lara",
+         "Luisa"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Stein",
+      "f": [
+         "Granit",
+         "Fels"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Widen",
+      "f": [
+         "Hasel",
+         "Hanf"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Madonna del Piano",
+      "f": [
+         "Michael del Piano",
+         "Elvis del Piano"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Au",
+      "f": [
+         "Aua",
+         "Autsch"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Brunnen",
+      "f": [
+         "Topf",
+         "Trog"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Lausen",
+      "f": [
+         "Flohen",
+         "Motten"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Hütten",
+      "f": [
+         "Baracken",
+         "Ställe"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Gräslikon",
+      "f": [
+         "Schrecklikon",
+         "Gfürchikon"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Betten",
+      "f": [
+         "Lüften",
+         "Saugen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Jona",
+      "f": [
+         "Aaron",
+         "David"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Gross",
+      "f": [
+         "Klein",
+         "Mittel"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Bassins",
+      "f": [
+         "Becken",
+         "Bad"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Laufen",
+      "f": [
+         "Gehen",
+         "Springen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Braunwald",
+      "f": [
+         "Gelbwald",
+         "Schwarzwald"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Buchs",
+      "f": [
+         "Zehder",
+         "Thuia"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Dorf",
+      "f": [
+         "Stadt",
+         "Land"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Bussy",
+      "f": [
+         "Kuss",
+         "Schmatz"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Tobel",
+      "f": [
+         "Schlucht",
+         "Tal"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Burg",
+      "f": [
+         "Kloster",
+         "Schloss"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Horn",
+      "f": [
+         "Cello",
+         "Bass"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Mönchaltorf",
+      "f": [
+         "Mönchbühl",
+         "Mönchwilen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Fraubrunnen",
+      "f": [
+         "Mannbrunnen",
+         "Kindbrunnen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Jens",
+      "f": [
+         "Nils",
+         "Hans"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Steg",
+      "f": [
+         "Ufer",
+         "Brücke"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Baden",
+      "f": [
+         "Tauchen",
+         "Surfen"
+      ]
+   },
+   {
+      "q": "Welche Ortschaft gibt es tatsächlich?",
+      "c": "Lohn",
+      "f": [
+         "Salär",
+         "Gehalt"
+      ]
+   }
+]
